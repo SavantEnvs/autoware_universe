@@ -1,0 +1,11 @@
+project: savantenvs/autoware_universe
+target: fuzz_vehicle_cmd_map
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vehicle_cmd_map/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_vehicle_cmd_map
+    libfuzzer: true
+    timeout: 5
