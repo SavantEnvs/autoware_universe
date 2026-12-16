@@ -1,0 +1,11 @@
+project: savantenvs/autoware_universe
+target: fuzz_planning_metrics
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_planning_metrics/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_planning_metrics
+    libfuzzer: true
+    timeout: 5

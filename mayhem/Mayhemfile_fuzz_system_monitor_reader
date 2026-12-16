@@ -1,0 +1,11 @@
+project: savantenvs/autoware_universe
+target: fuzz_system_monitor_reader
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_system_monitor_reader/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_system_monitor_reader
+    libfuzzer: true
+    timeout: 5
